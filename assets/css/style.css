@@ -1,0 +1,474 @@
+body {
+  font-family: "Poppins", sans-serif;
+  color: white;
+  font-size: 16px;
+
+  position: relative;
+  min-height: 100vh;
+  margin: 0;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+
+  background:
+    linear-gradient(rgba(52, 33, 33, 0.068), rgba(40, 25, 18, 0.434)),
+    url("../img/gambar_background.png");
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+
+  filter: blur(1px);
+
+  transform: scale(1.05);
+  z-index: -1;
+}
+
+.navbar {
+  background-color: #1a1110;
+}
+
+.navbar-brand {
+  color: #ffd700;
+}
+.navbar-brand:hover {
+  color: #ffd700;
+}
+
+.tombol-humberger {
+  color: white;
+  font-size: 24px;
+}
+
+.nav-link {
+  color: white;
+  font-size: 14px;
+}
+
+.nav-link:hover {
+  color: #ffd700;
+}
+
+.tombol-profil-dropdown {
+  border-color: white;
+}
+
+.tombol-profil-dropdown:hover {
+  color: #95810e;
+}
+
+.foto-profil-navbar {
+  width: 25px;
+  height: 25px;
+  object-fit: cover;
+}
+
+.dropdown-menu {
+  min-width: 100%;
+}
+
+.dropdown-item {
+  font-size: 14px;
+  color: white;
+  background-color: #3e3939;
+}
+
+.dropdown-item:hover {
+  background-color: #605f5f;
+  color: #ffd700;
+}
+
+.tombol-login-navbar:hover {
+  background-color: #95810e;
+  color: white;
+}
+
+.bagian-footer {
+  background-color: #1a1110;
+  color: #95810e;
+}
+
+.judul-halaman {
+  font-size: 28px;
+}
+
+.judul-login {
+  font-size: 24px;
+  color: #ffd700;
+}
+
+.pesan-error-login {
+  font-size: 15px;
+  font-weight: bold;
+  color: red;
+}
+
+.garis-bawah-judul-halaman {
+  margin-top: -1px;
+}
+
+.kartu-luar-berita-utama {
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.7), rgba(13, 5, 2, 0.8)),
+    url("../img/gambar_background_berita_utama.jpg");
+
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.tombol-aksi {
+  border-radius: 8px;
+}
+.tombol-aksi:hover {
+  color: #ffd700;
+}
+
+.tombol-tabel {
+  font-size: 16px;
+}
+
+.tombol-tabel:hover {
+  color: #ffd700;
+}
+
+.judul-berita-utama {
+  font-size: 24px;
+  color: #ffd700;
+}
+
+.judul-berita {
+  font-size: 18px;
+  color: #ffd700;
+}
+
+.tanggal-berita {
+  font-size: 13px;
+}
+
+.isi-berita {
+  color: white;
+}
+
+.teks-batas-3-baris {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  line-clamp: 3;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.kartu-luar {
+  background-color: #000000;
+}
+
+.judul-kartu {
+  font-size: 24px;
+  color: #ffd700;
+}
+
+.garis-bawah-judul-kartu {
+  color: #ffd700;
+  margin-top: -1px;
+}
+
+.kartu-berita {
+  border-color: #95810e;
+  background-color: transparent;
+}
+
+.gambar-berita {
+  object-fit: cover;
+  min-height: 120px;
+}
+
+.btn-xs {
+  padding: 2px 8px;
+  font-size: 14px;
+}
+
+.btn-kecil {
+  padding: 2px 8px;
+  font-size: 12px;
+}
+
+.foto-detail-berita {
+  aspect-ratio: 16 / 9;
+  max-width: 700px;
+  object-fit: cover;
+  border-color: #95810e;
+}
+
+.kartu-profil {
+  background-color: #352219;
+  border-color: #95810e;
+  transition:
+    transform 0.3s ease-in-out,
+    box-shadow 0.3s ease-in-out;
+}
+
+.kartu-profil:hover {
+  transform: scale(1.08);
+  box-shadow: 0 10px 20px rgba(255, 215, 0, 0.4);
+  z-index: 10;
+  cursor: pointer;
+}
+
+.foto-profil-anggota {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+}
+
+.nama-anggota {
+  color: white;
+}
+
+.posisi-seni {
+  font-size: 14px;
+  color: #ffd700;
+}
+
+.kartu-dokumentasi {
+  border-color: #95810e;
+  background-color: transparent;
+}
+
+.dokumentasi-foto {
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  max-height: 400px;
+}
+
+.judul-dokumentasi {
+  color: white;
+  font-size: 16px;
+}
+
+.galeriBerjalan .swiper-wrapper {
+  transition-timing-function: linear;
+}
+
+.galeriBerjalan {
+  padding-top: 10px;
+  padding-bottom: 20px;
+}
+
+.swiper-button-next:hover,
+.swiper-button-prev:hover {
+  color: #ffd700 !important;
+  transform: scale(1.3);
+  text-shadow: 0 0 15px rgba(255, 215, 0, 0.8);
+}
+
+.foto-profil-saya {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+}
+
+.keterangan-profil-saya {
+  color: #ffd700;
+  font-size: 14px;
+}
+
+.tombol-profil-dropdown:hover {
+  color: #95810e !important;
+}
+
+.tabel-akun-anggota {
+  border-color: #1a1110;
+}
+
+.kepala-tabel {
+  --bs-table-bg: #ffd700;
+  --bs-table-color: #1a1110;
+}
+
+.kartu-jadwal-tampil {
+  border-color: #95810e;
+  background-color: transparent;
+  color: white;
+}
+
+/* --- GAYA KHUSUS KALENDER --- */
+/* 1. KUNCI UTAMA: minmax(0, 1fr) agar kotak tidak melebar sendiri */
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 3px; 
+  margin-top: 12px;
+  width: 100%;
+}
+
+/* 2. Mengecilkan teks nama hari (Min, Sen, Sel...) */
+.nama-hari {
+  font-weight: bold;
+  text-align: center;
+  color: #f8f9fa; 
+  text-decoration: underline;
+  font-size: 13px; /* Ukuran huruf diperkecil */
+}
+
+/* 3. Menyesuaikan kotak tanggal */
+.date-cell {
+  min-height: 55px; /* Tinggi kotak diperkecil */
+  border: 1px solid #14314e; 
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 2px; /* Ruang kosong di dalam kotak dipepetkan */
+  cursor: pointer;
+  position: relative;
+  border-radius: 4px;
+  color: #f8f9fa; 
+  overflow: hidden; /* Mencegah isi kotak tumpah */
+}
+
+.date-cell .date-num {
+  font-size: 1rem; /* Mengecilkan angka tanggal */
+  text-align: center; 
+  width: 100%; 
+}
+
+/* 4. Mengecilkan tombol LIHAT agar muat di kotak sempit */
+.lihat-btn {
+  background-color: #0d6efd;
+  font-size: 9px; /* Huruf sangat kecil agar muat */
+  font-weight: bold;
+  padding: 2px 0px; /* Jarak kiri-kanan tombol dihilangkan */
+  text-transform: uppercase;
+  width: 100%;
+}
+.lihat-btn:hover {
+  color: #ffd700;
+  background-color: white;
+}
+
+.d-contents {
+  display: contents;
+}
+
+/* Mengubah dropdown bulan dan tahun jadi transparan bergaris kuning */
+#monthSelect,
+#yearSelect {
+  background-color: transparent;
+  border: 1px solid #95810e; /* Warna kuning (warning) bawaan Bootstrap */
+  color: #fff; /* Teks tetap putih */
+}
+
+/* Memastikan daftar pilihan di dalamnya tetap memiliki background gelap agar mudah dibaca */
+#monthSelect option,
+#yearSelect option {
+  color: #ffd700;
+}
+
+.kartu-kalender {
+  background-color: transparent;
+}
+
+.tombol-aksi-panah-kalender {
+  border-color: #95810e;
+  color: white;
+}
+
+.tombol-aksi-panah-kalender:hover {
+  background-color: #95810e;
+  font-weight: bolder;
+}
+
+.foto-pemilik-acara {
+  width: 200px;
+  height: 150px;
+  object-fit: cover;
+}
+
+.kartu-detail-jadwal-tampil {
+  color: white;
+  background-color: transparent;
+  border-color: #95810e;
+}
+
+.informasi-kehadiran-anggota {
+  background-color: #1a1110c1;
+  border-color: #95810e;
+}
+
+.keterangan-detail-jadwal-tampil {
+  font-size: 14px;
+  font-weight: 300;
+}
+
+.isi-detail-jadwal-tampil {
+  color: #95810e;
+  margin-bottom: 4px;
+  margin-inline-start: 24px;
+}
+
+.tabel-kehadiran-anggota {
+  border-color: #1a1110;
+  font-size: 13px;
+}
+
+.navigasi-tabel {
+  font-size: 13px;
+}
+
+.navigasi-tabel:hover {
+  color: #ffd700;
+}
+
+.popup-form {
+  backdrop-filter: blur(3px);
+}
+
+.wadah-form {
+  border-color: #ffd700;
+  background-color: #150707a9;
+}
+
+.body-form {
+  color: white;
+  font-size: 14px;
+  text-align: start;
+}
+
+.modal-header {
+  color: #ffd700;
+  border-color: #ffd90053;
+}
+
+.modal-footer {
+  border-color: #ffd90053;
+}
+
+input[type="file"].form-control::file-selector-button {
+  background-color: #9d9696;
+  color: rgb(1, 1, 1);
+  font-weight: bold;
+}
+
+input[type="file"].form-control:hover::file-selector-button {
+  background-color: #95810e !important;
+  color: white;
+  cursor: pointer; /* Sekalian menambahkan efek kursor tangan */
+}
+
+.foto-berita-saat-ini {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+}
+
+.keterangan-biarkan-input-kosong {
+  font-size: 14px;
+  font-weight: 200;
+  color: green;
+}
